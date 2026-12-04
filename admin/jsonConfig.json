@@ -56,6 +56,17 @@
       "lg": 4,
       "xl": 4
     },
+    "beep": {
+      "type": "checkbox",
+      "label": "beep",
+      "help": "beepHelp",
+      "newLine": true,
+      "xs": 12,
+      "sm": 12,
+      "md": 6,
+      "lg": 4,
+      "xl": 4
+    },
     "_refreshDevices": {
       "type": "sendTo",
       "label": "refreshDevices",
