@@ -7,6 +7,8 @@
   "passwordHelp": "Password used in the chosen cloud app",
   "interval": "Polling interval (seconds)",
   "intervalHelp": "How often the adapter polls each device locally over the LAN. Range 5–3600 seconds (default 30).",
+  "beep": "Beep on commands",
+  "beepHelp": "The indoor unit beeps when it receives a command from ioBroker (air conditioners and dehumidifiers). Uncheck to send commands silently.",
   "refreshDevices": "Refresh devices",
   "deviceList": "Devices",
   "deviceListHelp": "Click \"Refresh devices\" to pull the appliance list from the cloud account and merge in any IPs LAN discovery has seen. For appliances on a different subnet or behind a Wi-Fi access point that isolates clients, the IP column stays empty — type the IP by hand. The adapter unicast-probes every IP listed here on each discovery cycle in addition to broadcasting on its own subnets. Token and key are fetched from the cloud automatically; if the handshake still fails you can paste both here by hand (e.g. from msmart-ng). Press save to apply.",
