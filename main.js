@@ -5,6 +5,7 @@ const Json2iob = require("json2iob");
 
 const midea = require("./lib/midea");
 const { ACDevice } = require("./lib/midea/devices/ac");
+const { DehumidifierDevice } = require("./lib/midea/devices/dehumidifier");
 
 /**
  * @param {unknown} err
@@ -1686,6 +1687,12 @@ class MideaAdapter extends utils.Adapter {
         // screenDisplay accepts the string).
         const RENAME = { fanSpeedName: "fanSpeed", screenDisplayName: "screenDisplay" };
         update[RENAME[control] || control] = v;
+
+        // AC and dehumidifier set commands carry a "beep" flag (byte 1, 0x40)
+        // that defaults to on. Let the user silence the acknowledgement beep.
+        if (this.config.beep === false && (device instanceof ACDevice || device instanceof DehumidifierDevice)) {
+            update.beep = false;
+        }
 
         try {
             await device.setStatus(update);
