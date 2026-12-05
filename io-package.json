@@ -188,6 +188,7 @@
     "user": "",
     "password": "",
     "interval": 30,
+    "beep": true,
     "cloudApp": "msmarthome",
     "deviceList": []
   },
