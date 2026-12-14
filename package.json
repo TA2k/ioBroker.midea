@@ -39,7 +39,7 @@
     "@tsconfig/node22": "^22.0.7",
     "@types/node": "^26.6.11",
     "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "prettier": "^3.10.2",
     "typescript": "^7.0.2"
   },
